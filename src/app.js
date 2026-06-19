@@ -15,7 +15,7 @@ const app = express();
  * ✅ CORS CONFIGURATION (IMPORTANT)
  */
 const corsOptions = {
-  origin: ['http://localhost:5173', 'http://localhost:5174', 'https://event-management-frontend-tau.vercel.app'],
+  origin: ['http://localhost:5173', 'http://localhost:5174', 'https://smart-event-management-frontend.vercel.app'],
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   credentials: true,
 };
